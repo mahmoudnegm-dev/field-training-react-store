@@ -1,7 +1,5 @@
-# NovaStore - Product Management System
-
-> **School Field Training project** - Grade 3, Semester 1 (Programming specialization).
-> Unit 17 - Product management single page application, built with React and Vite.
+# School Field Training project - Grade 3, Semester 1
+## Unit 17 - NovaStore - Product Management System
 
 A single page application built with React and Vite for the Unit 17 training project. It combines a live product catalog, a product creation form, a shared shopping cart and client side routing.
 
